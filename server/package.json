@@ -1,0 +1,16 @@
+{
+  "name": "kh-tactics-relay",
+  "version": "1.83.0",
+  "description": "Relay de salas y reconexión para Kingdom Hearts Tactics",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "private": true
+}
